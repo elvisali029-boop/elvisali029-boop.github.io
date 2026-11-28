@@ -160,7 +160,10 @@ def carte(nom, fichier, tag, accent, lueur1, lueur2, lignes, puces, tel=True):
 (out / 'estory.svg').write_text(carte('Estory', 'estory', '03 · LECTURE ET PUBLICATION', '#ff9b7d', '#ff7148', '#8a3fb0',
     ['Lis. Publie. Sois prévenu.', 'Mangas, webtoons, BD africaines, romans.', 'En direct, notifications push même site', 'fermé, et une vraie appli Android.'],
     ['React', 'TypeScript', 'Realtime', 'Web Push', 'Android']), encoding='utf-8')
-(out / 'rice.svg').write_text(carte('Mon bureau', 'rice', '04 · RICE LINUX · HYPRLAND', '#f28cbf', '#e0559b', '#6d4bd8',
+(out / 'zunga.svg').write_text(carte('Zunga', 'zunga', '04 · TONTINES · CODE OUVERT', '#d6f25c', '#c4e04a', '#0f3d2e',
+    ['Cotise. Reçois. Sans disputes.', "L'ordre est tiré au sort, chaque paiement", 'est confirmé par celui qui reçoit et noté', 'dans un registre que rien ne peut effacer.'],
+    ['React', 'TypeScript', 'Supabase', 'PL/pgSQL', 'PGlite']), encoding='utf-8')
+(out / 'rice.svg').write_text(carte('Mon bureau', 'rice', '05 · RICE LINUX · HYPRLAND', '#f28cbf', '#e0559b', '#6d4bd8',
     ['Mon bureau, codé à la main.', 'Widgets QML : météo, tâches, paroles,', "agenda, système, GitHub. Couleurs du fond", "d'écran, texte lisible sur 151 fonds."],
     ['Hyprland', 'Quickshell', 'QML', 'Lua', 'Python'], tel=False), encoding='utf-8')
 

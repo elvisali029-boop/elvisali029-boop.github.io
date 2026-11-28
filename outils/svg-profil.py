@@ -42,7 +42,7 @@ def terminal():
         ('out', 'Des applis qui tiennent le terrain : réseau qui coupe,'),
         ('out', 'téléphones modestes, paiement par mobile money.'),
         ('cmd', 'ls projets/'),
-        ('dir', 'RHEEKA/   Kitty/   Estory/   Rice/   Manga_site/'),
+        ('dir', 'RHEEKA/   Kitty/   Estory/   Zunga/   Rice/'),
         ('cmd', 'cat setup.txt'),
         ('out', 'CachyOS · Hyprland · widgets QML maison (Quickshell)'),
         ('cmd', 'cat stack.txt'),
@@ -139,7 +139,7 @@ def contact():
 
 def chiffres():
     """Quatre grands chiffres qui montent l'un après l'autre."""
-    items = [('3', 'applis en ligne', 'RHEEKA, Kitty, Estory', '#f26b3a'),
+    items = [('4', 'applis en ligne', 'RHEEKA, Kitty, Estory, Zunga', '#f26b3a'),
              ('600+', 'tests de base de données', 'chaque règle vérifiée', '#3b82f6'),
              ('18', 'quartiers de Goma', 'dessinés sur la carte', '#e9a91b'),
              ('72', 'stickers originaux', 'dessinés pour Kitty', '#2dd4bf')]
