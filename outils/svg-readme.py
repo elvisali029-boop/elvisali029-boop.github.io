@@ -163,7 +163,10 @@ def carte(nom, fichier, tag, accent, lueur1, lueur2, lignes, puces, tel=True):
 (out / 'zunga.svg').write_text(carte('Zunga', 'zunga', '04 · TONTINES · CODE OUVERT', '#d6f25c', '#c4e04a', '#0f3d2e',
     ['Cotise. Reçois. Sans disputes.', "L'ordre est tiré au sort, chaque paiement", 'est confirmé par celui qui reçoit et noté', 'dans un registre que rien ne peut effacer.'],
     ['React', 'TypeScript', 'Supabase', 'PL/pgSQL', 'PGlite']), encoding='utf-8')
-(out / 'rice.svg').write_text(carte('Mon bureau', 'rice', '05 · RICE LINUX · HYPRLAND', '#f28cbf', '#e0559b', '#6d4bd8',
+(out / 'jimky.svg').write_text(carte('Jimky', 'jimky', '05 · IA · TERMINAL', '#7dd3fc', '#38bdf8', '#1e3a8a',
+    ['Mon assistant IA, dans le terminal.', "Il vérifie dans la doc avant de répondre,", 'teste son code et me demande avant', 'de toucher à mon PC.'],
+    ['Python', 'API Gemini', 'Rich', 'Linux'], tel=False), encoding='utf-8')
+(out / 'rice.svg').write_text(carte('Mon bureau', 'rice', '06 · RICE LINUX · HYPRLAND', '#f28cbf', '#e0559b', '#6d4bd8',
     ['Mon bureau, codé à la main.', 'Widgets QML : météo, tâches, paroles,', "agenda, système, GitHub. Couleurs du fond", "d'écran, texte lisible sur 151 fonds."],
     ['Hyprland', 'Quickshell', 'QML', 'Lua', 'Python'], tel=False), encoding='utf-8')
 
