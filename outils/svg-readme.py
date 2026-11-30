@@ -169,7 +169,10 @@ def carte(nom, fichier, tag, accent, lueur1, lueur2, lignes, puces, tel=True):
 (out / 'mangaka.svg').write_text(carte('Young Mangaka', 'mangaka', "06 · PROJET D'ÉCOLE · PHP", '#ff8fa3', '#ff4d6d', '#16213e',
     ['Dessine. Publie. Fais-toi lire.', 'Les jeunes mangakas publient leurs pages,', 'les lecteurs les lisent, commentent et', 'gardent leurs favoris. Sans framework.'],
     ['PHP 8', 'MariaDB', 'PDO', 'HTML', 'CSS', 'JavaScript']), encoding='utf-8')
-(out / 'rice.svg').write_text(carte('Mon bureau', 'rice', '07 · RICE LINUX · HYPRLAND', '#f28cbf', '#e0559b', '#6d4bd8',
+(out / 'osselet.svg').write_text(carte('Osselet', 'osselet', '07 · ANIMATION 2D', '#ffb35c', '#ff8a00', '#e86a92',
+    ['Anime. Dessine. Exporte.', 'Des personnages à os qu’on plie à la souris,', 'de l’image par image par-dessus, et un', 'export vidéo fait sur l’appareil.'],
+    ['React', 'TypeScript', 'Canvas 2D', 'WebCodecs']), encoding='utf-8')
+(out / 'rice.svg').write_text(carte('Mon bureau', 'rice', '08 · RICE LINUX · HYPRLAND', '#f28cbf', '#e0559b', '#6d4bd8',
     ['Mon bureau, codé à la main.', 'Widgets QML : météo, tâches, paroles,', "agenda, système, GitHub. Couleurs du fond", "d'écran, texte lisible sur 151 fonds."],
     ['Hyprland', 'Quickshell', 'QML', 'Lua', 'Python'], tel=False), encoding='utf-8')
 
