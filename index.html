@@ -184,7 +184,8 @@
   .ecran .barre { height: 26px; display: flex; gap: 6px; align-items: center; padding: 0 12px; background: #1c1c28; }
   .ecran .barre i { width: 9px; height: 9px; border-radius: 50%; }
   .ecran .barre i:nth-child(1) { background: #ff5f57; } .ecran .barre i:nth-child(2) { background: #febc2e; } .ecran .barre i:nth-child(3) { background: #28c840; }
-  .ecran img, .tel img { display: block; width: 100%; height: auto; }
+  .ecran img, .tel img, .ecran video { display: block; width: 100%; height: auto; }
+  .ecran .barre .fenetre { margin-left: 8px; font-size: 11px; color: #8a8aa0; letter-spacing: .02em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .tel { position: absolute; right: 0; bottom: 0; width: 30%; border-radius: 26px; overflow: hidden; border: 5px solid #1c1c28;
          box-shadow: 0 30px 60px -20px rgba(0,0,0,.9); transform: translateZ(60px); animation: flotte 6s ease-in-out infinite; }
   .infos .tag { display: inline-flex; font-size: 13px; font-weight: 600; padding: 5px 12px; border-radius: 999px; }
@@ -567,9 +568,9 @@
         <div class="scene apparait">
           <div class="lueur"></div>
           <div class="inclinable">
-            <div class="ecran"><div class="barre"><i></i><i></i><i></i></div>
-              <img src="images/osselet-ordi.webp" alt="Osselet en mode Dessiner : une fille tend la main sous une branche de cerisier, un pétale s'y pose ; calques Décor, Pétales (loin) et Pétales (devant)" width="1440" height="900"></div>
-            <div class="tel"><img src="images/osselet-tel.webp" alt="Osselet sur téléphone : la même scène en mode Animer, avec le squelette du personnage et les clés sur la ligne de temps" width="780" height="1688"></div>
+            <div class="ecran"><div class="barre"><i></i><i></i><i></i><span class="fenetre">le-vent-du-soir.mp4 · fait dans Osselet</span></div>
+              <video class="film" src="videos/osselet-film.mp4" poster="images/osselet-film.webp" width="1280" height="720" autoplay muted loop playsinline preload="metadata"
+                aria-label="Le vent du soir, court film de 12 secondes fait dans Osselet : au coucher du soleil, une fille marche jusqu'à un cerisier, un coup de vent soulève ses cheveux, un pétale se pose dans sa main puis s'envole"></video></div>
           </div>
         </div>
         <div class="infos">
@@ -591,7 +592,7 @@
           <div class="puces apparait" style="--d:.25s"><span>React</span><span>TypeScript</span><span>Canvas 2D</span><span>WebCodecs</span><span>Cinématique inverse</span></div>
           <a class="btn plein apparait" style="--d:.3s" href="https://osselet.vercel.app">Essayer Osselet
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-          <p class="note">Nouveau. La démo « Pétales de cerisier » se trouve dans Nouveau projet. Personnages originaux. Code source privé.</p>
+          <p class="note">Le film ci-contre, « Le vent du soir » (12 s), est entièrement fait dans Osselet : un personnage à os qui marche sans que ses pieds glissent, 10 calques image par image (ciel, cerisier, pétales, vent, lumière) et l'export vidéo de l'appli. Personnages originaux. Code source privé.</p>
         </div>
       </article>
     </div>
@@ -686,6 +687,12 @@
 <script>
 (() => {
   const calme = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Films : lecture seulement quand ils sont à l'écran ; pas de lecture automatique si on préfère moins d'animations
+  document.querySelectorAll('video.film').forEach(v => {
+    if (calme) { v.removeAttribute('autoplay'); v.pause(); v.controls = true; return; }
+    new IntersectionObserver(([e]) => { if (e.isIntersecting) v.play().catch(() => {}); else v.pause(); }, { threshold: .2 }).observe(v);
+  });
 
   // Discord : copier le pseudo
   document.querySelectorAll('.btn.discord').forEach(b => {
