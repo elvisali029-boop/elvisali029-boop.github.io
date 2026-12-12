@@ -30,7 +30,7 @@
   <rect width="1200" height="480" fill="#0f0f18"/>
   <rect width="1199" height="479" x=".5" y=".5" rx="24" fill="none" stroke="#fff" stroke-opacity=".08"/>
   <g class="gauche">
-    <text class="tag" x="56" y="92">05 · IA · TERMINAL</text>
+    <text class="tag" x="56" y="92">04 · IA · TERMINAL</text>
     <text class="nom" x="52" y="168">Jimky</text>
     <text class="txt" x="56" y="232">Mon assistant IA, dans le terminal.</text><text class="txt" x="56" y="262">Il vérifie dans la doc avant de répondre,</text><text class="txt" x="56" y="292">teste son code et me demande avant</text><text class="txt" x="56" y="322">de toucher à mon PC.</text>
     <rect x="56" y="372" width="72" height="32" rx="8" fill="none" stroke="#fff" stroke-opacity=".12"/><text class="chip" x="92.0" y="393" text-anchor="middle">Python</text><rect x="136" y="372" width="108" height="32" rx="8" fill="none" stroke="#fff" stroke-opacity=".12"/><text class="chip" x="190.0" y="393" text-anchor="middle">API Gemini</text><rect x="252" y="372" width="54" height="32" rx="8" fill="none" stroke="#fff" stroke-opacity=".12"/><text class="chip" x="279.0" y="393" text-anchor="middle">Rich</text><rect x="314" y="372" width="63" height="32" rx="8" fill="none" stroke="#fff" stroke-opacity=".12"/><text class="chip" x="345.5" y="393" text-anchor="middle">Linux</text>

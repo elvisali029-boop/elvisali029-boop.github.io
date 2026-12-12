@@ -151,28 +151,25 @@ def carte(nom, fichier, tag, accent, lueur1, lueur2, lignes, puces, tel=True):
 </g>
 </svg>'''
 
-(out / 'rheeka.svg').write_text(carte('RHEEKA', 'rheeka', '01 · MARKETPLACE · RHEEKA.COM', '#f26b3a', '#f26b3a', '#14213d',
-    ['Commande. Paie. Reçois.', "L'argent reste bloqué jusqu'à ce que tu", 'donnes ton code au livreur.', 'Personne n\'est payé avant la livraison.'],
-    ['React', 'TypeScript', 'Supabase', 'PostGIS', 'Android']), encoding='utf-8')
-(out / 'kitty.svg').write_text(carte('Kitty', 'kitty', '02 · MESSAGERIE', '#8fb0ff', '#9b5de5', '#5b82dd',
+(out / 'kitty.svg').write_text(carte('Kitty', 'kitty', '01 · MESSAGERIE', '#8fb0ff', '#9b5de5', '#5b82dd',
     ['Écris. Appelle. Partage.', 'Appels vidéo, groupes, statuts de 24 h,', 'sondages, position, 72 stickers maison.', 'La confidentialité est tenue par la base.'],
     ['React', 'TypeScript', 'Realtime', 'LiveKit', 'Web Push']), encoding='utf-8')
-(out / 'estory.svg').write_text(carte('Estory', 'estory', '03 · LECTURE ET PUBLICATION', '#ff9b7d', '#ff7148', '#8a3fb0',
+(out / 'estory.svg').write_text(carte('Estory', 'estory', '02 · LECTURE ET PUBLICATION', '#ff9b7d', '#ff7148', '#8a3fb0',
     ['Lis. Publie. Sois prévenu.', 'Mangas, webtoons, BD africaines, romans.', 'En direct, notifications push même site', 'fermé, et une vraie appli Android.'],
     ['React', 'TypeScript', 'Realtime', 'Web Push', 'Android']), encoding='utf-8')
-(out / 'zunga.svg').write_text(carte('Zunga', 'zunga', '04 · TONTINES · CODE OUVERT', '#d6f25c', '#c4e04a', '#0f3d2e',
+(out / 'zunga.svg').write_text(carte('Zunga', 'zunga', '03 · TONTINES · CODE OUVERT', '#d6f25c', '#c4e04a', '#0f3d2e',
     ['Cotise. Reçois. Sans disputes.', "L'ordre est tiré au sort, chaque paiement", 'est confirmé par celui qui reçoit et noté', 'dans un registre que rien ne peut effacer.'],
     ['React', 'TypeScript', 'Supabase', 'PL/pgSQL', 'PGlite']), encoding='utf-8')
-(out / 'jimky.svg').write_text(carte('Jimky', 'jimky', '05 · IA · TERMINAL', '#7dd3fc', '#38bdf8', '#1e3a8a',
+(out / 'jimky.svg').write_text(carte('Jimky', 'jimky', '04 · IA · TERMINAL', '#7dd3fc', '#38bdf8', '#1e3a8a',
     ['Mon assistant IA, dans le terminal.', "Il vérifie dans la doc avant de répondre,", 'teste son code et me demande avant', 'de toucher à mon PC.'],
     ['Python', 'API Gemini', 'Rich', 'Linux'], tel=False), encoding='utf-8')
-(out / 'mangaka.svg').write_text(carte('Young Mangaka', 'mangaka', "06 · PROJET D'ÉCOLE · PHP", '#ff8fa3', '#ff4d6d', '#16213e',
+(out / 'mangaka.svg').write_text(carte('Young Mangaka', 'mangaka', "05 · PROJET D'ÉCOLE · PHP", '#ff8fa3', '#ff4d6d', '#16213e',
     ['Dessine. Publie. Fais-toi lire.', 'Les jeunes mangakas publient leurs pages,', 'les lecteurs les lisent, commentent et', 'gardent leurs favoris. Sans framework.'],
     ['PHP 8', 'MariaDB', 'PDO', 'HTML', 'CSS', 'JavaScript']), encoding='utf-8')
-(out / 'osselet.svg').write_text(carte('Osselet', 'osselet', '07 · ANIMATION 2D', '#ffb35c', '#ff8a00', '#e86a92',
+(out / 'osselet.svg').write_text(carte('Osselet', 'osselet', '06 · ANIMATION 2D', '#ffb35c', '#ff8a00', '#e86a92',
     ['Anime. Dessine. Exporte.', 'Des personnages à os qu’on plie à la souris,', 'de l’image par image par-dessus, et un', 'export vidéo fait sur l’appareil.'],
     ['React', 'TypeScript', 'Canvas 2D', 'WebCodecs']), encoding='utf-8')
-(out / 'rice.svg').write_text(carte('Mon bureau', 'rice', '08 · RICE LINUX · HYPRLAND', '#f28cbf', '#e0559b', '#6d4bd8',
+(out / 'rice.svg').write_text(carte('Mon bureau', 'rice', '07 · RICE LINUX · HYPRLAND', '#f28cbf', '#e0559b', '#6d4bd8',
     ['Mon bureau, codé à la main.', 'Widgets QML : météo, tâches, paroles,', "agenda, système, GitHub. Couleurs du fond", "d'écran, texte lisible sur 151 fonds."],
     ['Hyprland', 'Quickshell', 'QML', 'Lua', 'Python'], tel=False), encoding='utf-8')
 

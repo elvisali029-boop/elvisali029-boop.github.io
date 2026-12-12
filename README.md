@@ -2,4 +2,4 @@
 
 Site : https://elvisali029-boop.github.io
 
-Une marketplace de Goma, Kitty (messagerie) et Estory (lecture et publication de mangas, webtoons, BD africaines et romans).
+Kitty (messagerie) et Estory (lecture et publication de mangas, webtoons, BD africaines et romans).

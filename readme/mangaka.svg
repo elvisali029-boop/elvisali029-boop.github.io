@@ -30,7 +30,7 @@
   <rect width="1200" height="480" fill="#0f0f18"/>
   <rect width="1199" height="479" x=".5" y=".5" rx="24" fill="none" stroke="#fff" stroke-opacity=".08"/>
   <g class="gauche">
-    <text class="tag" x="56" y="92">06 · PROJET D'ÉCOLE · PHP</text>
+    <text class="tag" x="56" y="92">05 · PROJET D'ÉCOLE · PHP</text>
     <text class="nom" x="52" y="168">Young Mangaka</text>
     <text class="txt" x="56" y="232">Dessine. Publie. Fais-toi lire.</text><text class="txt" x="56" y="262">Les jeunes mangakas publient leurs pages,</text><text class="txt" x="56" y="292">les lecteurs les lisent, commentent et</text><text class="txt" x="56" y="322">gardent leurs favoris. Sans framework.</text>
     <rect x="56" y="372" width="63" height="32" rx="8" fill="none" stroke="#fff" stroke-opacity=".12"/><text class="chip" x="87.5" y="393" text-anchor="middle">PHP 8</text><rect x="127" y="372" width="81" height="32" rx="8" fill="none" stroke="#fff" stroke-opacity=".12"/><text class="chip" x="167.5" y="393" text-anchor="middle">MariaDB</text><rect x="216" y="372" width="45" height="32" rx="8" fill="none" stroke="#fff" stroke-opacity=".12"/><text class="chip" x="238.5" y="393" text-anchor="middle">PDO</text><rect x="269" y="372" width="54" height="32" rx="8" fill="none" stroke="#fff" stroke-opacity=".12"/><text class="chip" x="296.0" y="393" text-anchor="middle">HTML</text><rect x="331" y="372" width="45" height="32" rx="8" fill="none" stroke="#fff" stroke-opacity=".12"/><text class="chip" x="353.5" y="393" text-anchor="middle">CSS</text><rect x="384" y="372" width="108" height="32" rx="8" fill="none" stroke="#fff" stroke-opacity=".12"/><text class="chip" x="438.0" y="393" text-anchor="middle">JavaScript</text>

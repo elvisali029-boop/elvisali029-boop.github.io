@@ -30,7 +30,7 @@
   <rect width="1200" height="480" fill="#0f0f18"/>
   <rect width="1199" height="479" x=".5" y=".5" rx="24" fill="none" stroke="#fff" stroke-opacity=".08"/>
   <g class="gauche">
-    <text class="tag" x="56" y="92">03 · LECTURE ET PUBLICATION</text>
+    <text class="tag" x="56" y="92">02 · LECTURE ET PUBLICATION</text>
     <text class="nom" x="52" y="168">Estory</text>
     <text class="txt" x="56" y="232">Lis. Publie. Sois prévenu.</text><text class="txt" x="56" y="262">Mangas, webtoons, BD africaines, romans.</text><text class="txt" x="56" y="292">En direct, notifications push même site</text><text class="txt" x="56" y="322">fermé, et une vraie appli Android.</text>
     <rect x="56" y="372" width="63" height="32" rx="8" fill="none" stroke="#fff" stroke-opacity=".12"/><text class="chip" x="87.5" y="393" text-anchor="middle">React</text><rect x="127" y="372" width="108" height="32" rx="8" fill="none" stroke="#fff" stroke-opacity=".12"/><text class="chip" x="181.0" y="393" text-anchor="middle">TypeScript</text><rect x="243" y="372" width="90" height="32" rx="8" fill="none" stroke="#fff" stroke-opacity=".12"/><text class="chip" x="288.0" y="393" text-anchor="middle">Realtime</text><rect x="341" y="372" width="90" height="32" rx="8" fill="none" stroke="#fff" stroke-opacity=".12"/><text class="chip" x="386.0" y="393" text-anchor="middle">Web Push</text><rect x="439" y="372" width="81" height="32" rx="8" fill="none" stroke="#fff" stroke-opacity=".12"/><text class="chip" x="479.5" y="393" text-anchor="middle">Android</text>
