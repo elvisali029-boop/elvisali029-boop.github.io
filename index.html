@@ -821,8 +821,15 @@
     c.style.setProperty('--my', (e.clientY - r.top) + 'px');
   }));
 })();
-  <!-- Statistiques visiteurs (gratuit, sans cookies, pas de nom) -->
-  <script data-goatcounter="https://VOTRE-CODE.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+  <!-- Statistiques visiteurs (Google Analytics 4) -->
+  <!-- Remplace G-XXXXXXXXXX par ton ID de mesure après avoir créé un compte sur analytics.google.com -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
 </script>
 </body>
 </html>
