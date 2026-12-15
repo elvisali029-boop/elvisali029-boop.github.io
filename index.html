@@ -94,7 +94,8 @@
             background-size: 64px 64px; mask-image: radial-gradient(ellipse at center, #000 20%, transparent 75%); -webkit-mask-image: radial-gradient(ellipse at center, #000 20%, transparent 75%); }
   .hero .wrap { position: relative; z-index: 1; width: 100%; display: grid; grid-template-columns: 1.35fr 1fr; gap: 40px; align-items: center; }
   .badge { display: inline-flex; align-items: center; gap: 10px; padding: 6px 14px 6px 8px; border-radius: 999px; border: 1px solid var(--line);
-           background: rgba(255,255,255,.04); font-size: 14px; color: var(--muted); animation: entre 1s var(--ease) both; }
+           background: rgba(255,255,255,.05); font-size: 14px; color: var(--muted); animation: entre 1s var(--ease) both;
+           box-shadow: 0 4px 14px rgba(0,0,0,.35); }
   .badge i { width: 8px; height: 8px; border-radius: 50%; background: #34d399; animation: pulse 2s infinite; margin-left: 6px; }
   @keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(52,211,153,.6); } 70%, 100% { box-shadow: 0 0 0 10px rgba(52,211,153,0); } }
   @keyframes entre { from { opacity: 0; transform: translateY(20px); } }
@@ -114,7 +115,8 @@
   .hero .actions { animation: entre 1s var(--ease) .55s both; }
   .btn { position: relative; display: inline-flex; align-items: center; gap: 10px; padding: 14px 24px; border-radius: 999px; font-weight: 600; font-size: 15px;
          border: 1px solid var(--line); background: rgba(255,255,255,.04); transition: transform .4s var(--ease), border-color .3s; overflow: hidden; }
-  .btn:hover { transform: translateY(-3px); border-color: rgba(255,255,255,.25); }
+  .btn:hover { transform: translateY(-3px); border-color: rgba(255,255,255,.25);
+               box-shadow: 0 12px 24px -8px rgba(0,0,0,.5); }
   .btn.plein { background: var(--text); color: var(--bg); border-color: var(--text); }
   .btn.plein::after { content: ""; position: absolute; inset: 0; background: linear-gradient(110deg, transparent 30%, rgba(255,255,255,.7) 50%, transparent 70%);
                       transform: translateX(-120%); transition: transform .8s var(--ease); }
@@ -216,7 +218,9 @@
   .apropos p { color: var(--muted); font-size: 18px; margin: 0 0 18px; }
   .apropos p b { color: var(--text); font-weight: 600; }
   .cartes { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-  .carte { position: relative; padding: 22px; border-radius: 18px; border: 1px solid var(--line); background: var(--card); overflow: hidden; }
+  .carte { position: relative; padding: 22px; border-radius: 18px; border: 1px solid var(--line); background: var(--card); overflow: hidden;
+           transition: transform .3s var(--ease), box-shadow .3s var(--ease); }
+  .carte:hover { transform: translateY(-2px); box-shadow: 0 12px 28px -8px rgba(0,0,0,.6); }
   .carte::before { content: ""; position: absolute; inset: 0; background: radial-gradient(300px circle at var(--mx, 50%) var(--my, 50%), rgba(59,130,246,.18), transparent 50%);
                    opacity: 0; transition: opacity .4s; }
   .carte:hover::before { opacity: 1; }
@@ -608,7 +612,7 @@
         <div>
           <p class="apparait">Je conçois des applications <b>web et mobile</b>, avec Flutter, React et Supabase. Basé à Goma, je travaille à distance.</p>
           <p class="apparait" style="--d:.08s">Ici, le réseau coupe, les téléphones sont modestes et on paie par <b>mobile money</b>. Alors je fais des pages légères, des adresses posées sur la carte et des règles de sécurité tenues par la base, pas seulement par l'écran.</p>
-          <p class="apparait" style="--d:.16s">Toujours en train d'apprendre, ouvert aux collaborations.</p>
+          <p class="apparait" style="--d:.16s">En apprentissage continu, ouvert aux collaborations professionnelles.</p>
         </div>
         <div class="cartes">
           <div class="carte apparait">
